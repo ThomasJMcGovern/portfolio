@@ -1,4 +1,6 @@
-# TJ McGovern’s portfolio
+# TJ McGovern’s portfolio · August 2026
+
+This is an earlier version of my portfolio. **[See my current work at teejmcgovern.com](https://teejmcgovern.com/)**
 
 A Next.js App Router site running with Bun. The homepage combines a full-body portrait, handwritten signature, paper texture, and sketch navigation.
 
